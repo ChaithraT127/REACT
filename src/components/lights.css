@@ -1,0 +1,17 @@
+.container{
+    background-color: gray;
+    width:150px;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 10px;
+}
+.lights {
+    border-radius: 50%;
+    border: solid 1px black;
+    background-color: bisque;
+    width: 100px;
+    height: 100px;
+}
